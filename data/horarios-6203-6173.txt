@@ -1,6 +1,7 @@
 🚌 LÍNEA 141 - Paradas L6203 + L6173
-📅 14/12/2026 14:18:20
-📊 2 horarios
+📅 15/12/2026 10:24:25
+📊 3 horarios
 
- 1. 14:48 - 215D_LA PLATA (30min) @ L6203
- 2. 15:27 - 215A_LA PLATA (69min) @ L6173
+ 1. 10:54 - 215A_LA PLATA (30min) @ L6173
+ 2. 11:08 - 215C_ESC AGRARIA-LA PLATA (44min) @ L6203
+ 3. 12:02 - 215A_LA PLATA (98min) @ L6173
