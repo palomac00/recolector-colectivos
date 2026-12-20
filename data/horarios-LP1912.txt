@@ -1,6 +1,4 @@
 🚌 LÍNEA 141 - Parada LP1912
-📅 19/12/2026 21:54:12
-📊 2 horarios
+📅 20/12/2026 02:47:53
+📊 0 horarios
 
- 1. 22:34 - 215C_EL PATO (40min) @ LP1912
- 2. 22:46 - 23_HERNANDEZ (52min) @ LP1912
